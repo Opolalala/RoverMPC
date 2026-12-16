@@ -24,9 +24,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'path_publisher = huskey_mpc.path_publisher:main',
-            'mpc_controller = huskey_mpc.mpc_controller:main',
-            'fake_rover = huskey_mpc.fake_rover:main',
+            'path_publisher = mppi_controller.path_publisher:main',
+            'fake_rover = mppi_controller.fake_rover:main',
         ],
     },
 )
