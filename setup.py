@@ -1,6 +1,6 @@
 from setuptools import find_packages, setup
 
-package_name = 'huskey_mpc'
+package_name = 'mppi_controller'
 
 setup(
     name=package_name,
