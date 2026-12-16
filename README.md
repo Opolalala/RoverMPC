@@ -13,15 +13,15 @@ A script generates a cubic Bezier path, and MPPI follows it from the start pose 
 ## Install
 
 ```bash
-mkdir -p ~/ros2_ws/src && cd ~/ros2_ws/src
+mkdir -p ~/mpc_ros/src && cd ~/mpc_ros/src
 git clone https://github.com/Opolalala/RoverMPC.git
-cd ~/ros2_ws
+cd ~/mpc_ros
 rosdep install --from-paths src --ignore-src -r -y
 colcon build --symlink-install
 source install/setup.bash
 ```
 
-Run `source ~/ros2_ws/install/setup.bash` in every new terminal.
+Run `source ~/mpc_ros/install/setup.bash` in every new terminal.
 
 ## Run
 
