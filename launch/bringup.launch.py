@@ -2,7 +2,8 @@ from launch import LaunchDescription
 from launch_ros.actions import Node
 
 def generate_launch_description():
-    params = '/home/opola/mpc_ros/nav2_params4.yaml'
+    params = os.path.join(
+        get_package_share_directory('huskey_mpc'), 'config', 'nav2_params.yaml'
     return LaunchDescription([
         Node(package='nav2_controller', executable='controller_server',
              output='screen', parameters=[params],
