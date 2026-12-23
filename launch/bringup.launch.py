@@ -14,12 +14,9 @@ def generate_launch_description():
         Node(package='nav2_velocity_smoother', executable='velocity_smoother',
              output='screen', parameters=[params],
              remappings=[('cmd_vel', 'cmd_vel_nav')]),
-        Node(package='nav2_collision_monitor', executable='collision_monitor',
-             output='screen', parameters=[params]),
         Node(package='nav2_lifecycle_manager', executable='lifecycle_manager',
              name='lifecycle_manager_navigation', output='screen',
              parameters=[{'autostart': True,
                           'node_names': ['controller_server',
-                                         'velocity_smoother',
-                                         'collision_monitor']}]),
+                                         'velocity_smoother']}]),
     ])
